@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sara-greco-30b680311/"><img src="https://img.shields.io/badge/LinkedIn-Sara%20Greco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Qxsarax/Master-Projects"><img src="https://img.shields.io/badge/Portfolio-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
+  <a href="https://github.com/Qxsarax?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-All%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
 </p>
 
 ---
