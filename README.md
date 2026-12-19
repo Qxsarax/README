@@ -26,10 +26,10 @@ I studied **Sociology** before moving into **Data Science and AI**, and I bring 
 
 | Project | What it does | Tech | Result |
 |---|---|---|---|
-| [**Carcinoma Classification**](https://github.com/Qxsarax/MSc-Data-Science-Projects/tree/main/artificial%20intelligence%20and%20machine%20learning) | Classifies histopathological images into three classes with only 62 labelled images (Kaggle challenge) | PyTorch, ResNet, Grad-CAM | Deep learning on very small data |
+| [**Carcinoma Classification**](https://github.com/Qxsarax/MSc-Data-Science-Projects/tree/main/ai-machine-learning) | Classifies histopathological images into three classes with only 62 labelled images (Kaggle challenge) | PyTorch, ResNet, Grad-CAM | ResNet18 from scratch, 7 pooling functions compared |
 | [**Anti-Spam Email Classifier**](https://github.com/Qxsarax/Master-Projects/tree/main/anti-spam-email-classifier) | Detects spam and analyses what spam emails talk about | NLP, TF-IDF, LDA, NER | 98% accuracy |
 | [**Face Detection**](https://github.com/Qxsarax/Master-Projects/tree/main/face-detection-hog-svm) | Finds faces in photos for a digital camera | HOG, SVM, sliding window | 95% accuracy |
-| [**Numerical Optimization**](https://github.com/Qxsarax/MSc-Data-Science-Projects/tree/main/optimization%20techniques%20for%20data%20science%20and%20cybersecurity) | Gradient methods, Newton, BFGS, ISTA/FISTA and neural network optimizers implemented from scratch | NumPy | Team project |
+| [**Numerical Optimization**](https://github.com/Qxsarax/MSc-Data-Science-Projects/tree/main/optimization-techniques) | Gradient methods, Newton, BFGS, ISTA/FISTA and neural network optimizers implemented from scratch | NumPy | Team project |
 | [**Credit Scoring**](https://github.com/Qxsarax/Master-Projects/tree/main/credit-scoring) | Predicts creditworthiness for credit card issuance | Random Forest, imbalanced data | 0.84 recall on minority class |
 | [**Insurance Cross-Selling**](https://github.com/Qxsarax/Master-Projects/tree/main/insurance-cross-selling) | Finds customers likely to buy a new policy | SMOTE, Logistic Regression | ROC AUC 0.82 |
 
