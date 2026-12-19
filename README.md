@@ -1,4 +1,4 @@
-# Hi, I'm Sara Greco 👋
+# Hi, I'm Sara Greco 
 
 **Data Scientist** with an MSc in Data Science & Artificial Intelligence and a background in Sociology.
 
