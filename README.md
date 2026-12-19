@@ -26,6 +26,7 @@ I studied **Sociology** before moving into **Data Science and AI**, and I bring 
 
 | Project | What it does | Tech | Result |
 |---|---|---|---|
+| [**Chronic Disease Analysis**](https://github.com/Qxsarax/MSc-Data-Science-Projects/tree/main/programming-for-data-science) | Data pipeline on WHO, OWID and clinical data plus two MCP servers that let Claude answer health questions in natural language | Python, DuckDB, scikit-learn, MCP | 27/27 correct answers, 88.9% accuracy |
 | [**Carcinoma Classification**](https://github.com/Qxsarax/MSc-Data-Science-Projects/tree/main/ai-machine-learning) | Classifies histopathological images into three classes with only 62 labelled images (Kaggle challenge) | PyTorch, ResNet, Grad-CAM | ResNet18 from scratch, 7 pooling functions compared |
 | [**Anti-Spam Email Classifier**](https://github.com/Qxsarax/Master-Projects/tree/main/anti-spam-email-classifier) | Detects spam and analyses what spam emails talk about | NLP, TF-IDF, LDA, NER | 98% accuracy |
 | [**Face Detection**](https://github.com/Qxsarax/Master-Projects/tree/main/face-detection-hog-svm) | Finds faces in photos for a digital camera | HOG, SVM, sliding window | 95% accuracy |
@@ -51,11 +52,13 @@ More projects: [**Master-Projects**](https://github.com/Qxsarax/Master-Projects)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-191919?style=flat)
 
 **Data & big data**
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat&logo=neo4j&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
