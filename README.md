@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sara-greco-30b680311/"><img src="https://img.shields.io/badge/LinkedIn-Sara%20Greco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:saragreco02@icloud.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Qxsarax?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-All%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
 </p>
 
@@ -77,4 +78,4 @@ More projects: [**Master-Projects**](https://github.com/Qxsarax/Master-Projects)
 
 ---
 
-<p align="center"><i>Let's connect on <a href="https://www.linkedin.com/in/sara-greco-30b680311/">LinkedIn</a></i></p>
+<p align="center"><i>Let's connect on <a href="https://www.linkedin.com/in/sara-greco-30b680311/">LinkedIn</a> or write to me at <a href="mailto:saragreco02@icloud.com">saragreco02@icloud.com</a></i></p>
