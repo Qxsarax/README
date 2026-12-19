@@ -70,10 +70,10 @@ More projects: [**Master-Projects**](https://github.com/Qxsarax/Master-Projects)
 
 ## Education
 
-- **MSc in Data Science & Artificial Intelligence**
+- **MSc in Data Science & Artificial Intelligence** – Università degli Studi di Salerno
 - **Master in Data Science** – ProfessionAI
 - **Master in Data Analytics** – ProfessionAI
-- **BSc in Sociology**
+- **BSc in Sociology** – Università degli Studi di Salerno
 
 ---
 
